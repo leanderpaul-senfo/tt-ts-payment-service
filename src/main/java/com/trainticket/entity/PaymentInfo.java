@@ -1,4 +1,4 @@
-package com.trainticket.domain;
+package com.trainticket.entity;
 
 
 public class PaymentInfo {

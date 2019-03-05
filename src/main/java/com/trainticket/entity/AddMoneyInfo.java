@@ -1,15 +1,12 @@
-package com.trainticket.domain;
-
-import org.springframework.data.mongodb.core.mapping.Document;
+package com.trainticket.entity;
 
 
-@Document(collection="addMoney")
-public class AddMoney {
+public class AddMoneyInfo {
     private String userId;
     private String money;
 
 
-    public AddMoney(){}
+    public AddMoneyInfo(){}
 
     public String getUserId() {
         return userId;
@@ -26,4 +23,5 @@ public class AddMoney {
     public void setMoney(String money) {
         this.money = money;
     }
+
 }
