@@ -4,12 +4,12 @@ import org.springframework.data.mongodb.core.mapping.Document;
 
 
 @Document(collection="addMoney")
-public class AddMoney {
+public class Money {
     private String userId;
     private String money;
 
 
-    public AddMoney(){}
+    public Money(){}
 
     public String getUserId() {
         return userId;
